@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API = axios.create({ baseURL: 'http://localhost:5000/api' });
+const API = axios.create({ baseURL: 'https://expense-tracker-app-1-l0oi.onrender.com' });
 
 API.interceptors.request.use((req) => {
     const userString = localStorage.getItem('user');
